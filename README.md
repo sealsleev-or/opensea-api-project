@@ -1,2 +1,22 @@
-# opensea-api-project
-# OpenSea API Integration Project  ## 项目说明 - 项目名称：NFT展示平台 - 用途：学习OpenSea API，构建个人NFT展示页面 - 技术栈：React/Node.js/OpenSea API - 状态：开发中  ## 目的 用于申请OpenSea API key，进行个人学习和开发实践。
+# OpenSea API 集成学习项目
+
+## 🎯 项目目标
+这是一个用于**学习与教育**的个人项目，旨在通过集成OpenSea API，理解Web3和NFT市场的基础技术栈与商业模式。
+
+## 📋 计划实现的功能
+1.  **NFT画廊**：安全地读取并展示指定钱包地址的NFT藏品。
+2.  **市场数据查看**：学习获取合集（Collection）的地板价、交易历史等公开数据。
+3.  **API交互演示**：构建一个简单的前端界面，演示如何与OpenSea API进行安全交互。
+
+## 🛠 技术栈
+- **前端**：React / Next.js
+- **API层**：OpenSea API v2
+- **部署**：Vercel (计划中)
+
+## 🔐 承诺与声明
+- **个人用途**：本项目仅用于个人技术学习，无任何商业计划。
+- **遵守条款**：将严格遵守OpenSea的API使用条款和开发者政策。
+- **数据安全**：不会处理任何用户私钥，仅使用只读权限的API。
+
+## 📁 项目状态
+正在准备基础框架，等待API密钥以进行集成开发。
